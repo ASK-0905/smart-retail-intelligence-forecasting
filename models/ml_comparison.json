@@ -1,0 +1,74 @@
+{
+  "linear_regression": {
+    "metrics": {
+      "MAE": 80.3642,
+      "RMSE": 244.494,
+      "MAPE": 166.4452
+    },
+    "model_path": "C:\\Users\\Sai kumar\\OneDrive\\Desktop\\SMART RETAIL INTELLIGENCE & DEMAND FORECASTING SYSTEM\\models\\linear_regression.joblib",
+    "features": [
+      "store_nbr",
+      "onpromotion",
+      "day",
+      "week",
+      "month",
+      "year",
+      "day_of_week",
+      "is_weekend",
+      "is_holiday",
+      "sales_lag_7",
+      "sales_lag_14",
+      "sales_lag_30",
+      "sales_rolling_mean_7",
+      "sales_rolling_mean_30"
+    ]
+  },
+  "random_forest": {
+    "metrics": {
+      "MAE": 66.0765,
+      "RMSE": 238.0779,
+      "MAPE": 38.487
+    },
+    "model_path": "C:\\Users\\Sai kumar\\OneDrive\\Desktop\\SMART RETAIL INTELLIGENCE & DEMAND FORECASTING SYSTEM\\models\\random_forest.joblib",
+    "features": [
+      "store_nbr",
+      "onpromotion",
+      "day",
+      "week",
+      "month",
+      "year",
+      "day_of_week",
+      "is_weekend",
+      "is_holiday",
+      "sales_lag_7",
+      "sales_lag_14",
+      "sales_lag_30",
+      "sales_rolling_mean_7",
+      "sales_rolling_mean_30"
+    ]
+  },
+  "xgboost": {
+    "metrics": {
+      "MAE": 64.7037,
+      "RMSE": 227.6723,
+      "MAPE": 45.2893
+    },
+    "model_path": "C:\\Users\\Sai kumar\\OneDrive\\Desktop\\SMART RETAIL INTELLIGENCE & DEMAND FORECASTING SYSTEM\\models\\xgboost.joblib",
+    "features": [
+      "store_nbr",
+      "onpromotion",
+      "day",
+      "week",
+      "month",
+      "year",
+      "day_of_week",
+      "is_weekend",
+      "is_holiday",
+      "sales_lag_7",
+      "sales_lag_14",
+      "sales_lag_30",
+      "sales_rolling_mean_7",
+      "sales_rolling_mean_30"
+    ]
+  }
+}

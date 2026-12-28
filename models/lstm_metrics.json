@@ -1,0 +1,12 @@
+{
+  "metrics": {
+    "MAE": 109184.6016,
+    "RMSE": 129200.4666,
+    "MAPE": 13.1844
+  },
+  "model_path": "C:\\Users\\Sai kumar\\OneDrive\\Desktop\\SMART RETAIL INTELLIGENCE & DEMAND FORECASTING SYSTEM\\models\\lstm_model.keras",
+  "scaler_path": "C:\\Users\\Sai kumar\\OneDrive\\Desktop\\SMART RETAIL INTELLIGENCE & DEMAND FORECASTING SYSTEM\\models\\lstm_scaler.joblib",
+  "lookback": 30,
+  "epochs": 15,
+  "batch_size": 16
+}

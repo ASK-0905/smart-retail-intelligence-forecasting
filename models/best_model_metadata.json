@@ -1,0 +1,32 @@
+{
+  "best_model_name": "xgboost",
+  "selection_metric": "RMSE",
+  "metrics": {
+    "MAE": 64.7037,
+    "RMSE": 227.6723,
+    "MAPE": 45.2893
+  },
+  "model_path": "C:\\Users\\Sai kumar\\OneDrive\\Desktop\\SMART RETAIL INTELLIGENCE & DEMAND FORECASTING SYSTEM\\models\\xgboost.joblib",
+  "all_models": {
+    "linear_regression": {
+      "MAE": 80.3642,
+      "RMSE": 244.494,
+      "MAPE": 166.4452
+    },
+    "random_forest": {
+      "MAE": 66.0765,
+      "RMSE": 238.0779,
+      "MAPE": 38.487
+    },
+    "xgboost": {
+      "MAE": 64.7037,
+      "RMSE": 227.6723,
+      "MAPE": 45.2893
+    },
+    "lstm": {
+      "MAE": 109184.6016,
+      "RMSE": 129200.4666,
+      "MAPE": 13.1844
+    }
+  }
+}
