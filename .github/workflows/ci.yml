@@ -34,4 +34,4 @@ jobs:
 
       - name: Run unit & API tests with pytest
         run: |
-          pytest -v
+          python -m pytest -v
