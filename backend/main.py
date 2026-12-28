@@ -67,8 +67,10 @@ def predict(request: PredictRequest):
 def forecast_product(
     product_id: int,
     store_nbr: int = Query(1, ge=1),
-    horizon_days: Literal[7, 30, 90] = Query(30),
+    horizon_days: int = Query(30),
 ):
+    if horizon_days not in (7, 30, 90):
+        raise HTTPException(status_code=422, detail="horizon_days must be 7, 30, or 90.")
     base_features = {
         "store_nbr": store_nbr,
         "onpromotion": 0,

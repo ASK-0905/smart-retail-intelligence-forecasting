@@ -1,0 +1,13 @@
+# Exclude virtual environments, git history, caches, and local data from Docker build
+venv/
+.venv/
+env/
+.git/
+.github/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/
+.env
+*.log
